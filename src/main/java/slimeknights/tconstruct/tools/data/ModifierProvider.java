@@ -1,4 +1,4 @@
-package slimeknights.tconstruct.tools.data;
+﻿package slimeknights.tconstruct.tools.data;
 
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.data.PackOutput;
@@ -28,10 +28,10 @@ import net.minecraft.world.level.LightLayer;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.LevelEvent;
 import net.minecraft.world.level.block.LiquidBlock;
-import net.minecraftforge.common.ForgeMod;
-import net.minecraftforge.common.ToolActions;
-import net.minecraftforge.common.crafting.conditions.IConditionBuilder;
-import net.minecraftforge.fluids.FluidType;
+import net.neoforged.neoforge.common.ForgeMod;
+import net.neoforged.neoforge.common.ToolActions;
+import net.neoforged.neoforge.common.crafting.conditions.IConditionBuilder;
+import net.neoforged.neoforge.fluids.FluidType;
 import slimeknights.mantle.client.TooltipKey;
 import slimeknights.mantle.data.predicate.IJsonPredicate;
 import slimeknights.mantle.data.predicate.block.BlockPredicate;

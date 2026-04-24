@@ -1,4 +1,4 @@
-package slimeknights.tconstruct.tools.modules.armor;
+﻿package slimeknights.tconstruct.tools.modules.armor;
 
 import com.mojang.datafixers.util.Function5;
 import com.mojang.datafixers.util.Function7;
@@ -10,7 +10,7 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.EquipmentSlot.Type;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraftforge.common.ToolActions;
+import net.neoforged.neoforge.common.ToolActions;
 import slimeknights.mantle.data.loadable.field.LoadableField;
 import slimeknights.mantle.data.loadable.primitive.IntLoadable;
 import slimeknights.mantle.data.loadable.record.RecordLoadable;

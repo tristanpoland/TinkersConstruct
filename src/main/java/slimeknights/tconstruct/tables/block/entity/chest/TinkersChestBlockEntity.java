@@ -1,4 +1,4 @@
-package slimeknights.tconstruct.tables.block.entity.chest;
+﻿package slimeknights.tconstruct.tables.block.entity.chest;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -10,7 +10,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraftforge.items.ItemStackHandler;
+import net.neoforged.neoforge.items.ItemStackHandler;
 import slimeknights.mantle.block.entity.MantleBlockEntity;
 import slimeknights.tconstruct.TConstruct;
 import slimeknights.tconstruct.tables.TinkerTables;

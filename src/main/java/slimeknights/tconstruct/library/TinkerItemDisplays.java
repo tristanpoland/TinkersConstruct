@@ -1,11 +1,10 @@
-package slimeknights.tconstruct.library;
+﻿package slimeknights.tconstruct.library;
 
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemDisplayContext;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.registries.IForgeRegistry;
-import net.minecraftforge.registries.RegisterEvent;
+import net.neoforged.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.neoforged.neoforge.registries.IForgeRegistry;
+import net.neoforged.neoforge.registries.RegisterEvent;
 import slimeknights.tconstruct.TConstruct;
 
 import java.util.Locale;
@@ -15,7 +14,7 @@ public class TinkerItemDisplays {
   private TinkerItemDisplays() {}
 
   public static void init() {
-    FMLJavaModLoadingContext.get().getModEventBus().addListener(TinkerItemDisplays::registerDisplay);
+    net.neoforged.fml.ModContainer.getEventBus().addListener(TinkerItemDisplays::registerDisplay);
   }
 
   /** Used by the melter and smeltery for display of items its melting */
@@ -42,8 +41,8 @@ public class TinkerItemDisplays {
 
   /** Registers all item display types */
   private static void registerDisplay(RegisterEvent event) {
-    if (event.getRegistryKey() == ForgeRegistries.Keys.DISPLAY_CONTEXTS) {
-      IForgeRegistry<ItemDisplayContext> registry = ForgeRegistries.DISPLAY_CONTEXTS.get();
+    if (event.getRegistryKey() == NeoForgeRegistries.Keys.DISPLAY_CONTEXTS) {
+      IForgeRegistry<ItemDisplayContext> registry = NeoForgeRegistries.DISPLAY_CONTEXTS.get();
       register(registry, MELTER);
       register(registry, TABLE);
       register(registry, CASTING_TABLE);

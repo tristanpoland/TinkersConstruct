@@ -1,40 +1,33 @@
 package slimeknights.tconstruct.gadgets.capability;
 
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.player.Player;
-import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.common.capabilities.Capability;
-import net.minecraftforge.common.capabilities.CapabilityManager;
-import net.minecraftforge.common.capabilities.CapabilityToken;
-import net.minecraftforge.common.capabilities.RegisterCapabilitiesEvent;
-import net.minecraftforge.event.AttachCapabilitiesEvent;
-import net.minecraftforge.eventbus.api.EventPriority;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.capabilities.EntityCapability;
+import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import slimeknights.tconstruct.TConstruct;
 
-/** Capability logic */
-public class PiggybackCapability {
-  private static final ResourceLocation ID = TConstruct.getResource("piggyback");
-  public static final Capability<PiggybackHandler> PIGGYBACK = CapabilityManager.get(new CapabilityToken<>() {});
+import javax.annotation.Nullable;
 
+/** Exposes {@link PiggybackHandler} on the player. */
+public class PiggybackCapability {
   private PiggybackCapability() {}
 
-  /** Registers this capability */
-  public static void register() {
-    FMLJavaModLoadingContext.get().getModEventBus().addListener(EventPriority.NORMAL, false, RegisterCapabilitiesEvent.class, PiggybackCapability::register);
-    MinecraftForge.EVENT_BUS.addGenericListener(Entity.class, PiggybackCapability::attachCapability);
+  public static final EntityCapability<PiggybackHandler, Void> PIGGYBACK =
+    EntityCapability.createVoid(TConstruct.getResource("piggyback"), PiggybackHandler.class);
+
+  public static void register(IEventBus bus) {
+    bus.addListener(PiggybackCapability::onRegisterCapabilities);
   }
 
-  /** Registers the capability with the event bus */
-  private static void register(RegisterCapabilitiesEvent event) {
-    event.register(PiggybackHandler.class);
+  private static void onRegisterCapabilities(RegisterCapabilitiesEvent event) {
+    event.registerEntity(PIGGYBACK, EntityType.PLAYER,
+      (entity, ctx) -> new PiggybackHandler((Player) entity));
   }
 
-  /** Event listener to attach the capability */
-  private static void attachCapability(AttachCapabilitiesEvent<Entity> event) {
-    if (event.getObject() instanceof Player) {
-      event.addCapability(ID, new PiggybackHandler((Player) event.getObject()));
-    }
+  /** Gets the piggyback handler for the given player, or null if not available */
+  @Nullable
+  public static PiggybackHandler get(Player player) {
+    return player.getCapability(PIGGYBACK);
   }
 }

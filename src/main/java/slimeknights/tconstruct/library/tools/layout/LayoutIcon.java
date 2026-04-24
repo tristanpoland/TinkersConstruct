@@ -1,4 +1,4 @@
-package slimeknights.tconstruct.library.tools.layout;
+﻿package slimeknights.tconstruct.library.tools.layout;
 
 import com.google.common.annotations.VisibleForTesting;
 import com.google.gson.JsonDeserializationContext;
@@ -16,7 +16,7 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.util.GsonHelper;
 import net.minecraft.world.item.ItemStack;
-import net.minecraftforge.common.crafting.CraftingHelper;
+import net.neoforged.neoforge.common.crafting.CraftingHelper;
 import slimeknights.mantle.util.JsonHelper;
 import slimeknights.tconstruct.library.recipe.partbuilder.Pattern;
 

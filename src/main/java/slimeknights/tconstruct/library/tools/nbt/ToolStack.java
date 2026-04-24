@@ -1,4 +1,4 @@
-package slimeknights.tconstruct.library.tools.nbt;
+﻿package slimeknights.tconstruct.library.tools.nbt;
 
 import com.google.common.collect.ImmutableSet;
 import lombok.AccessLevel;
@@ -11,7 +11,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
-import net.minecraftforge.items.ItemHandlerHelper;
+import net.neoforged.neoforge.items.ItemHandlerHelper;
 import org.jetbrains.annotations.ApiStatus.Internal;
 import slimeknights.tconstruct.TConstruct;
 import slimeknights.tconstruct.common.TinkerTags;

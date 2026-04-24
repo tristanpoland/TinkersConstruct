@@ -1,4 +1,4 @@
-package slimeknights.tconstruct.plugin.jei.entity;
+﻿package slimeknights.tconstruct.plugin.jei.entity;
 
 import lombok.Getter;
 import mezz.jei.api.forge.ForgeTypes;
@@ -19,7 +19,7 @@ import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraftforge.fluids.FluidStack;
+import net.neoforged.neoforge.fluids.FluidStack;
 import slimeknights.mantle.fluid.tooltip.FluidTooltipHandler;
 import slimeknights.mantle.plugin.jei.MantleJEIConstants;
 import slimeknights.mantle.plugin.jei.entity.EntityIngredientRenderer;

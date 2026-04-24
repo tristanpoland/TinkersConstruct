@@ -1,10 +1,10 @@
-package slimeknights.tconstruct.tools.data;
+﻿package slimeknights.tconstruct.tools.data;
 
 import com.google.gson.JsonObject;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.item.ArmorItem.Type;
 import net.minecraft.world.phys.Vec2;
-import net.minecraftforge.common.data.ExistingFileHelper;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import slimeknights.tconstruct.TConstruct;
 import slimeknights.tconstruct.library.data.AbstractToolItemModelProvider;
 import slimeknights.tconstruct.tools.TinkerTools;

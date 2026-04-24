@@ -1,4 +1,4 @@
-package slimeknights.tconstruct.library.materials;
+﻿package slimeknights.tconstruct.library.materials;
 
 import com.google.gson.JsonObject;
 import lombok.AccessLevel;
@@ -9,7 +9,7 @@ import lombok.experimental.Accessors;
 import net.minecraft.tags.TagKey;
 import net.minecraft.util.GsonHelper;
 import net.minecraft.util.RandomSource;
-import net.minecraftforge.common.crafting.conditions.ICondition;
+import net.neoforged.neoforge.common.crafting.conditions.ICondition;
 import slimeknights.mantle.data.loadable.LegacyLoadable;
 import slimeknights.mantle.data.loadable.field.ContextKey;
 import slimeknights.mantle.data.loadable.mapping.ConditionalLoadable.ConditionalObject;

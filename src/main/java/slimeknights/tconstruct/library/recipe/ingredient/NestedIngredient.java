@@ -1,11 +1,11 @@
-package slimeknights.tconstruct.library.recipe.ingredient;
+﻿package slimeknights.tconstruct.library.recipe.ingredient;
 
 import it.unimi.dsi.fastutil.ints.IntList;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraftforge.common.crafting.AbstractIngredient;
+import net.neoforged.neoforge.common.crafting.AbstractIngredient;
 
 import javax.annotation.Nullable;
 

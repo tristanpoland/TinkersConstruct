@@ -1,10 +1,10 @@
-package slimeknights.tconstruct.smeltery.block.entity.inventory;
+﻿package slimeknights.tconstruct.smeltery.block.entity.inventory;
 
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import lombok.Setter;
 import net.minecraft.world.item.ItemStack;
-import net.minecraftforge.items.IItemHandler;
+import net.neoforged.neoforge.items.IItemHandler;
 import slimeknights.tconstruct.library.recipe.molding.IMoldingContainer;
 
 /** Wrapper around an item handler for the sake of use as a molding inventory */

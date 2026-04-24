@@ -1,6 +1,6 @@
-package slimeknights.tconstruct.test;
+﻿package slimeknights.tconstruct.test;
 
-import net.minecraftforge.fml.ModContainer;
+import net.neoforged.fml.ModContainer;
 import net.minecraftforge.forgespi.language.IModInfo;
 
 public class TestModContainer extends ModContainer {

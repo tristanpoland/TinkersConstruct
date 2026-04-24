@@ -1,4 +1,4 @@
-package slimeknights.tconstruct.library.tools.definition;
+﻿package slimeknights.tconstruct.library.tools.definition;
 
 import com.google.common.collect.ImmutableMap;
 import lombok.AccessLevel;
@@ -6,7 +6,7 @@ import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraftforge.network.NetworkEvent.Context;
+import net.neoforged.neoforge.network.NetworkEvent.Context;
 import slimeknights.mantle.network.packet.IThreadsafePacket;
 
 import java.util.Map;
